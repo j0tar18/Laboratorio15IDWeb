@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Laboratorio 15</title>
+
+</head>
+<body>
+    <h1>Ejercicios de Manipulación del DOM - HTML Base</h1>
+    
+    <section id="Ejercicio03">
+        <!-- Ejercicio 3: Primer h2 -->
+        <h2>Sección de Párrafos</h2>
+    </section>
+    
+    <!-- Ejercicio 4 y 10: Múltiples párrafos -->
+    <section id="Ejercicio04_10">
+        <p>Este es el primer párrafo del documento.</p>
+        <p>Párrafo número dos.</p>
+        <p class="oculto">Párrafo número tres (oculto).</p>
+        <p>Párrafo número cuatro.</p>
+        <p>Párrafo número cinco.</p>
+    </section>
+
+    <!-- Ejercicio 5: Primera imagen -->
+    <section id="Ejercicio05">
+        <h2>Sección de Imágenes</h2>
+        <img src="https://img.icons8.com/color/1200/dota.jpg" alt="Dota2" width="100px">
+        <img src="https://img.icons8.com/fluent/1200/rocket-league.jpg" alt="Rocket League" width="100px">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW2o5t2HWMxYpOmed
+                vDy9TTvGybAw5q_pzIGAXMJ8-9TS_CmcVN711HRGuFwQHVtc5K7k&usqp=CAU" alt="Spotify" width="100px">
+    </section>
+    
+    <!-- Ejercicio 6 y 7: Listas con elementos -->
+    <section id="Ejercicio06">
+        <h2>Listas con Elementos</h2>
+        <ul id="miLista">
+            <li>Item A</li>
+            <li class="oculto">Item B (oculto)</li>
+            <li>Item C</li>
+            <li class="oculto">Item D (oculto)</li>
+            <li>Item E</li>
+        </ul>
+    </section>
+
+    <section id="Ejercicio07">
+        <ul id="otraLista">
+            <li>Elemento Uno</li>
+            <li>Elemento Dos</li>
+            <li>Elemento Tres</li>
+        </ul>
+    </section>
+    
+    <!-- Ejercicio 8: Múltiples divs -->
+    <section id="Ejercicio08">
+        <h2>Sección de Divs</h2>
+        <div>Primer div</div>
+        <div>Segundo div</div>
+        <div>Tercer div</div>
+        <div>Cuarto div</div>
+        <div>Quinto div</div>
+    </section>
+    
+    <!-- Ejercicio 11: Contenedor para insertar lista -->
+    <section id="Ejercicio11">  
+        <h2>Contenedor para Lista Dinámica</h2>
+        
+    </section>
+    
+    <!-- Ejercicio 12: Párrafo a reemplazar -->
+    <section id="Ejercicio12">
+        <h2>Sección con Párrafo a Reemplazar</h2>
+        <p id="parrafoReemplazar">Este párrafo será reemplazado por un div.</p>
+        <p>Este párrafo permanecerá intacto.</p>
+    </section>
+    
+    <!-- Ejercicio 13: Varios párrafos (el último se eliminará) -->
+    <section id="Ejercicio13">
+        <h2>Sección con Múltiples Párrafos</h2>
+        <p>Primer párrafo de esta sección.</p>
+        <p>Segundo párrafo de esta sección.</p>
+        <p>Tercer párrafo de esta sección.</p>
+        <p>Este es el último párrafo y será eliminado.</p>
+    </section>
+    
+    <!-- Ejercicio 14: Contenedor a vaciar -->
+    <section id="Ejercicio14">
+        <h2>Contenedor a Vaciar</h2>
+        <div id="contenido">
+            <p>Contenido 1 a eliminar</p>
+            <p>Contenido 2 a eliminar</p>
+            <div>Contenido 3 a eliminar</div>
+            <span>Contenido 4 a eliminar</span>
+            <p>Contenido 5 a eliminar</p>
+        </div>
+    </section>
+    
+    <!-- Ejercicio 15: Main con articles -->
+    <main>
+        <h2>Sección Main con Articles</h2>
+        <article>
+            <h3>Primer Article</h3>
+            <p>Este es el contenido del primer article que será clonado.</p>
+        </article>
+        <article>
+            <h3>Segundo Article</h3>
+            <p>Contenido del segundo article.</p>
+        </article>
+    </main>
+    
+    <!-- Ejercicio 16: Lista para mover último elemento al principio -->
+    <section id="Ejercicio16">
+        <h2>Lista para Reordenar Elementos</h2>
+        <ul id="listaReordenar">
+            <li>Primero</li>
+            <li>Segundo</li>
+            <li>Tercero</li>
+            <li>Cuarto</li>
+            <li>Último (mover al principio)</li>
+        </ul>
+    </section>
+    
+    <!-- Ejercicio 17: Contenedor con párrafos para ordenar alfabéticamente -->
+    <section id="Ejercicio17">
+        <h2>Párrafos para Ordenar Alfabéticamente</h2>
+        <p>Zebra</p>
+        <p>Manzana</p>
+        <p>Banana</p>
+        <p>Elefante</p>
+        <p>Casa</p>
+        <p>Dinosaurio</p>
+        <p>Árbol</p>
+    </section>
+    
+    <!-- Ejercicio 18: Múltiples sections para data-index -->
+    <section id="Ejercicio18">
+        <section>
+            <h2>Primera Sección (data-index 0)</h2>
+            <p>Contenido de la primera sección.</p>
+        </section>
+        
+        <section>
+            <h2>Segunda Sección (data-index 1)</h2>
+            <p>Contenido de la segunda sección.</p>
+        </section>
+        
+        <section>
+            <h2>Tercera Sección (data-index 2)</h2>
+            <p>Contenido de la tercera sección.</p>
+        </section>
+        
+        <section>
+            <h2>Cuarta Sección (data-index 3)</h2>
+            <p>Contenido de la cuarta sección.</p>
+        </section>
+    </section>
+
+    <!-- Ejercicio 19: Aquí se insertará el párrafo con el conteo de divs -->
+    <section id="Ejercicio19">
+        <h2>Sección para Mostrar Conteo de Divs</h2>
+    </section>
+    
+    <!-- Ejercicio 20: Aquí se insertará la lista con spans internos -->
+    <section id="Ejercicio20">
+        <h2>Sección para Lista con Spans Anidados</h2>
+    </section>
+    
+    <!-- Ejercicio 21: Contenedor para crear y eliminar párrafos -->
+    <div id="contenedor">
+        <h2>Contenedor para Párrafos Dinámicos</h2>
+        
+    </div>
+    
+    <!-- Ejercicio 22: Sección para restructurar completamente -->
+    <section id="Ejercicio22">
+        <h2>Título Original</h2>
+    </section>
+    <script src="Ejercicios.js"></script>
+</body>
+</html>

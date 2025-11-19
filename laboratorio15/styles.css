@@ -1,0 +1,51 @@
+.resaltado {
+    background-color: yellow;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.oculto {
+    display: none;
+}
+
+#contenedor {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: #ddd;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #f5f5f5;
+}
+
+section {
+    margin: 20px 0;
+    padding: 15px;
+    border: 1px solid #ccc;
+    background-color: white;
+}
+
+article {
+    margin: 15px 0;
+    padding: 10px;
+    border: 2px solid #007bff;
+    background-color: #e7f3ff;
+}
+
+main {
+    padding: 20px;
+    background-color: #fff;
+    margin-top: 20px;
+}
+
+img {
+    margin: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
